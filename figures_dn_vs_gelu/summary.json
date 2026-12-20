@@ -1,0 +1,160 @@
+{
+  "paired_training": {
+    "eval_wins": 57,
+    "eval_total": 57,
+    "eval_mean_diff": -0.02258771929824559,
+    "eval_std_diff": 0.03329350113168359,
+    "last10_mean_diff": -0.018360000000000022,
+    "last10_std_diff": 0.001445129751959938,
+    "last5_gelu_val": 2.59988,
+    "last5_dn_val": 2.58096,
+    "last5_gelu_bpb": 0.9020800000000001,
+    "last5_dn_bpb": 0.89552,
+    "best_gelu": {
+      "step": 28000,
+      "val": 2.5508,
+      "bpb": 0.885
+    },
+    "best_dn": {
+      "step": 28000,
+      "val": 2.5311,
+      "bpb": 0.8782
+    },
+    "gap_gelu_mean": 0.024552631578947316,
+    "gap_dn_mean": 0.02394385964912275
+  },
+  "anatomy_18layer": {
+    "erank_per_layer": [
+      59.95,
+      39.84,
+      49.65,
+      57.21,
+      59.19,
+      59.43,
+      59.08,
+      58.69,
+      59.57,
+      60.01,
+      60.56,
+      60.74,
+      60.77,
+      60.82,
+      61.03,
+      61.41,
+      61.53,
+      61.32
+    ],
+    "prank_per_layer": [
+      32.4,
+      1.45,
+      2.66,
+      11.92,
+      30.31,
+      33.46,
+      31.2,
+      32.05,
+      32.37,
+      33.67,
+      39.15,
+      38.99,
+      39.7,
+      39.46,
+      40.18,
+      40.77,
+      43.1,
+      44.01
+    ],
+    "erank_mean": 58.37905396355523,
+    "erank_min_max": [
+      39.837379455566406,
+      61.53220748901367
+    ],
+    "prank_mean": 31.491248263253105,
+    "prank_min_max": [
+      1.4457364082336426,
+      44.00597381591797
+    ],
+    "top16_energy_mean_pct": 56.43679168489244,
+    "beta_mean_per_layer": [
+      -0.4733,
+      -0.481,
+      -0.4615,
+      -0.4589,
+      -0.4559,
+      -0.4594,
+      -0.4637,
+      -0.4671,
+      -0.4647,
+      -0.463,
+      -0.4644,
+      -0.4602,
+      -0.4609,
+      -0.4599,
+      -0.4614,
+      -0.4568,
+      -0.4622,
+      -0.4686
+    ],
+    "beta_overall_mean": -0.46348944637510514,
+    "flip_rate_mean_pct": 21.84022845643939,
+    "lag_abs_mean_all_layers": [
+      0.07015,
+      0.10998,
+      0.04637,
+      0.02764,
+      0.01912,
+      0.01447,
+      0.01177,
+      0.01109
+    ],
+    "lag_abs_ratio_lag0_to_lag1": 0.6378098130226135
+  },
+  "eval_and_ablation": {
+    "fixed_val_524k": {
+      "gelu": {
+        "loss": 2.605147808790207,
+        "se": 0.027733824101887485,
+        "bpb": 0.9039076043350761,
+        "ppl": 13.533225484608254
+      },
+      "pure_dn": {
+        "loss": 2.585012429393828,
+        "se": 0.027728045912179537,
+        "bpb": 0.8969212358491317,
+        "ppl": 13.26345394563612
+      },
+      "diff_loss": -0.020135379396378994,
+      "diff_bpb": -0.006986368485944361
+    },
+    "ablations": {
+      "no_lag1_7": {
+        "loss": 6.183471305295825,
+        "delta": 3.598458875901997
+      },
+      "no_conv": {
+        "loss": 7.416666314005852,
+        "delta": 4.831653884612024
+      },
+      "no_c_lowrank_V0": {
+        "loss": 7.948440128937364,
+        "delta": 5.363427699543536
+      },
+      "linear_only": {
+        "loss": 9.880868017673492,
+        "delta": 7.2958555882796645
+      }
+    },
+    "samples": {
+      "gelu": {
+        "Photosynthesis is the process by which": "Photosynthesis is the process by which plants convert sunlight into energy that can be used to power their growth, making it a crucial part of our lives. Here are some important benefits of this process:\n\n1. Renewable Energy: Plants absorb almost all of the sun’s energy and convert it into usable energy, which is vital for our survival. This energy helps to regulate the weather, cools the air, and reduces the risk of flooding.\n\n2. Food: Plants need nutrients and other nutrients to survive. Without enough nutrients, plants can’t grow quickly, leading to starvation and food shortages.\n\n3. Education and Training: Plants require a significant amount of education and training to develop their skills and knowledge. This training helps to develop new skills and knowledge, which is important for survival and growth",
+        "The theory of general relativity": "The theory of general relativity, the theory of the electromagnetic theory, and the theory of some general relativity have all been at the forefront of discussions on the field of cosmology.\n\nIn the most recent years, scientific discoveries involving the existence of black holes and the origin of cosmic ray bursts had become an issue of concern. The best known case of a black hole located in the center of a black hole is the CMB region in the Universe. In the vicinity of the CMB regions, the CMB is a region of mass $M_{c}$ that is located at the centre of the galaxy, and in the vicinity of the CMB region, a black hole is located in the center of the Milky Way galaxy.\n\nThe field of cosmology is largely influenced by the processes of mass inflation and the",
+        "def fibonacci(n):": "def fibonacci(n):\ndef fibonacci(n):\nif n <= 1:\nreturn 1\nelif n == 6:\nreturn fibonacci(n-1) + fibonacci(n-2)\nelif n == 9:\nreturn fibonacci(n-1) + fibonacci(n-2)\nelif n <= 11:\nreturn fibonacci(n-1) + fibonacci(n-2)\nelif n == 13:\nreturn fibonacci(n-1) + fibonacci(n-2)\nelif n == 15:\nreturn fibonacci(n-1) + fibonacci(n-2)\nreturn fibonacci(n-1) + fibon"
+      },
+      "pure_dn": {
+        "Photosynthesis is the process by which": "Photosynthesis is the process by which plants grow and produce energy. Plants use sunlight to produce energy, which is then used to fuel their cell membranes.\n\nOne important aspect of photosynthesis is what is captured in each cell. Plants use sunlight to produce energy, which is then used to make their own food. Water is used to turn water into glucose, a sugar that can be used to make energy, and oxygen to make food.\n\nIt's worth noting that photosynthesis is a complex process, and many plants have a specific mechanism for releasing energy. Without photosynthesis, plants would not have the ability to use photosynthesis, but without it, they would not be able to produce food.\nUser: How does photosynthesis occur.\nAssistant: Photosynthesis occurs through the combination of light and chemical reactions. During photos",
+        "The theory of general relativity": "The theory of general relativity for the general relativity of string theory is called \"the general theory of relativity\". There are two different theories of general relativity (the fundamental model and the general theory of spacetime) under different names. The basic theory of relativity comes from the fact that spacetime is flat, but curved, and particles are moving along straight lines like a ball. This is known as the Einstein field equation, in which the general theory of relativity is the equation of motion.\n\nThe special case of general relativity that we will talk about, is called \"the general theory of relativity.\" When there is a \"relativistic\" physical law (that describes how a particle's own position changes with respect to another particle's position, then you should be able to use it to describe the movement of a particle in",
+        "def fibonacci(n):": "def fibonacci(n):\n if n >= 0:\n return 1\n else:\n return fibonacci(n-1) + fibonacci(n-2)\n\nprint(fibonacci(5)) # Output: 1\nprint(fibonacci(-5)) # Output: 1\n\nfibonacci_func(5) # Calculate the fibonacci numbers for the given input\nprint(fibonacci_func(-5)) # Output: 1\n```\n\nHowever, note that this function assumes that the input numbers are non-negative and the list is sorted in ascending order. If you want to handle the case where the input list has different lengths, you may want to modify the function to handle the cases:\n\n```python"
+      }
+    }
+  }
+}

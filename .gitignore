@@ -1,0 +1,9 @@
+*.pt
+*.pth
+*.bin
+*.tmp
+datasets/
+dataset/
+_tik_cache/
+__pycache__/
+*.pyc
