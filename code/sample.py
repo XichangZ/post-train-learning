@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def main():
     p = argparse.ArgumentParser(description="Generate text from trained nanoModel")
     p.add_argument("--ckpt", type=str, default=os.path.join(HERE, "ckpt.pt"), help="权重路径")
-    p.add_argument("--prompt", type=str, default="def fibonacci(n):", help="提示词")
+    p.add_argument("--prompt", type=str, default="Your favorite football team is", help="提示词")
     p.add_argument("--max_new_tokens", type=int, default=300, help="生成 token 数")
     p.add_argument("--temperature", type=float, default=0.8, help="采样温度")
     p.add_argument("--top_k", type=int, default=50, help="Top-K 截断")

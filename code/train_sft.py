@@ -8,7 +8,7 @@ from torch.utils.data import DataLoader
 from model import nanoModel
 from sft_dataset import SFTDataset
 
-OVERFIT_TEST = True
+OVERFIT_TEST = False
 
 PRETRAIN_CKPT = "code/ckpt.pt"                
 TRAIN_PATH = "datasets/sft/sft_train.jsonl"   
